@@ -1,4 +1,5 @@
-# Welcome to the plone_mobile wiki!
+Welcome to the plone_mobile wiki!
+=================================
 
 An Android client for the use and management of a Plone CMS site.
 
