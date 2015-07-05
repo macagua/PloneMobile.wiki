@@ -1,4 +1,0 @@
-About plone_mobile project
-==========================
-
-TODO.
