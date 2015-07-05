@@ -22,7 +22,7 @@ developed:
 
 * Managing accessories (add-on).
 
-# Motivaciones e inspiración
+# Motivation & Inspiration
 The _motivation_ is based on the current CMS offering a native client for Android as [Wordpress](https://play.google.com/store/apps/details?id=org.wordpress.android) and [Joomla](https://play.google.com/store/apps/details?id=org.joooid_1_1.android), but Plone does not have a native client for Android.
 
 _Inspiration_ is based on the discontinued initiative [PloneDroid](https://sites.google.com/site/plonedroid/).
