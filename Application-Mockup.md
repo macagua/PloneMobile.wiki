@@ -32,3 +32,16 @@ The preliminary mockup or visual designs mobile client interfaces are as follows
 
 ***
 
+![Content type publish](https://farm1.staticflickr.com/315/19436556285_4a2e2b9185_o.png)
+
+**Content type publish**
+
+***
+
+![Application settings](https://farm1.staticflickr.com/445/18815940353_25d41d4ca1_o.png)
+
+**Application settings**
+
+***
+
+
