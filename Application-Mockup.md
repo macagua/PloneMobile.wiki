@@ -38,7 +38,7 @@ The preliminary mockup or visual designs mobile client interfaces are as follows
 
 ***
 
-![Application settings](https://github.com/macagua/PloneMobile/raw/master/docs/445/plonemobile_07_18815943543_o.jpg)
+![Application settings](https://github.com/macagua/PloneMobile/raw/master/docs/plonemobile_07_18815943543_o.jpg)
 
 **Application settings**
 
